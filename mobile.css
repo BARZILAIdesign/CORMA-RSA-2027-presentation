@@ -66,14 +66,15 @@ html[data-portrait] [data-label="Giveaways · Bath Bombs"]>.gv,html[data-portrai
 html[data-portrait] [data-label="Giveaways · Earphones"]>div:first-of-type,html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"]>div:first-of-type{left:72px!important;right:72px!important;top:200px!important}
 html[data-portrait] [data-label="Giveaways · Earphones"]>div:nth-of-type(2),html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"]>div:nth-of-type(2){left:0!important;right:0!important;top:auto!important;bottom:200px!important;height:calc(var(--H) - 700px)!important;flex-direction:column!important;align-items:center!important;justify-content:space-evenly!important}
 html[data-portrait] [data-label="Giveaways · Earphones"] .gv,html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"] .gv{height:min(624px,calc((var(--H) - 730px)/2))!important;width:auto!important;aspect-ratio:3/2}
-html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type{left:72px!important;right:72px!important;top:190px!important;grid-template-columns:repeat(2,456px)!important;row-gap:min(44px,calc((var(--H) - 1500px)/8))!important}
-html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:first-child{height:auto!important;grid-column:1/-1!important;margin-bottom:min(30px,calc((var(--H) - 1600px)/8))}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type{left:72px!important;right:72px!important;top:190px!important;grid-template-columns:repeat(2,456px)!important;row-gap:min(44px,calc((var(--H) - 1400px)/9))!important}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:first-child{height:auto!important;grid-column:1/-1!important;margin-bottom:20px}
 html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:nth-child(2){grid-column:1/-1!important}
-html[data-portrait] [data-label="Giveaways · Desk"] .gv{width:456px!important;height:calc(min(304px,(var(--H) - 1010px)/3))!important}
-html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:nth-child(2) .gv{width:936px!important;height:calc(min(560px,(var(--H) - 1010px)/3*1.35))!important}
+html[data-portrait] [data-label="Giveaways · Desk"] .gv{width:456px!important;height:calc(min(304px,(var(--H) - 975px)/3.5))!important}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:nth-child(2) .gv{width:936px!important;height:calc(min(560px,(var(--H) - 975px)/3.5*1.4))!important}
 html[data-portrait] [data-label="Giveaways · Desk"] .gv+div>div:first-child{font-size:29px!important;letter-spacing:.03em!important}
 html[data-portrait] [data-label="Giveaways · Desk"] .gv+div>div:last-child{font-size:27px!important}
-html[data-portrait] [data-label^="Giveaways ·"]>div:first-of-type>div[style*="font-size:28px"],html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:first-child>div:last-child{font-size:36px!important}
+html[data-portrait] [data-label="Giveaways · Desk"] h2 br{display:none!important}
+html[data-portrait] [data-label="Giveaways · Bath Bombs"]>div:first-of-type>h2+div,html[data-portrait] [data-label="Giveaways · Insulated Thermal Bottle"]>div:first-of-type>h2+div,html[data-portrait] [data-label="Giveaways · Key Chain"]>div:first-of-type>h2+div,html[data-portrait] [data-label="Giveaways · Oura Ring"]>div:first-of-type>h2+div,html[data-portrait] [data-label="Giveaways · Earphones"]>div:first-of-type>h2+div,html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"]>div:first-of-type>h2+div,html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:first-child>h2+div{font-size:38px!important}
 html[data-portrait] [data-label^="Giveaways ·"] .gv .gv-in{transform:none!important;box-shadow:none!important}
 html[data-portrait] [data-label^="Giveaways ·"] h2{font-size:92px!important}
 html[data-portrait] [data-label="Thank you"]>div:first-of-type{padding:72px!important}
