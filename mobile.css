@@ -1,0 +1,82 @@
+/* Phone + upright tablet layout. Desktop and landscape keep the 16:9 slide. */
+html,body{background:#000;margin:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;overscroll-behavior:none;touch-action:manipulation!important}
+#m-bar{display:none}
+html[data-portrait] #m-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483100;display:flex;align-items:center;justify-content:space-between;box-sizing:border-box;padding:6px max(14px,env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left));background:#0a0a0a;border-top:1px solid rgba(255,255,255,.14);font-family:"Forza",var(--font-body),sans-serif;color:#fff;-webkit-user-select:none;user-select:none}
+#m-bar button{-webkit-appearance:none;appearance:none;background:none;border:0;margin:0;padding:0 12px;min-width:52px;height:48px;color:#fff;font:inherit;font-size:14px;letter-spacing:.14em;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#m-bar button:disabled{opacity:.25}
+#m-bar svg{display:block;margin:auto;width:24px;height:24px}
+#m-bar .grp{display:flex;align-items:center}
+#m-bar .n{min-width:64px;text-align:center;font-size:15px;letter-spacing:.08em}
+#m-bar .n b{color:#F5C86B;font-weight:700}
+@media (hover:none){[data-index-btn]{padding:34px 26px!important;margin:-34px -26px!important}}
+
+#m-sound{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:2147483200;-webkit-appearance:none;appearance:none;background:#F5C86B;color:#000;border:0;border-radius:30px;height:48px;padding:0 26px;font-family:"Forza",sans-serif;font-size:15px;letter-spacing:.12em;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+html:not([data-portrait]) #m-sound{bottom:calc(18px + env(safe-area-inset-bottom))}
+html[data-portrait] [data-index-btn]{display:none!important}
+html[data-portrait] section>div:has(>x-import),html[data-portrait] section>div[style*="bottom:64px"],html[data-portrait] section>div[style*="bottom: 64px"],html[data-portrait] section>div[style*="height:26%"],html[data-portrait] section>div[style*="height: 26%"]{display:none!important}
+html[data-portrait] section>img[src*="barzilai-logo"]{left:72px!important;top:72px!important;height:36px!important}
+html[data-portrait] section>img[data-src*="-view-"],html[data-portrait] section>img[data-src*="experience/"]{top:190px!important;bottom:200px!important;left:0!important;right:0!important;margin:auto 0!important;animation-duration:30s!important}
+html[data-portrait] section>img[data-src*="corma/a-view-1"]{height:min(821px,calc(100% - 390px))!important;object-position:55.8% 50%!important}
+html[data-portrait] section>img[data-src*="corma/a-view-2"]{height:min(1215px,calc(100% - 390px))!important;object-position:58.0% 50%!important}
+html[data-portrait] section>img[data-src*="corma/a-view-3"]{height:min(1321px,calc(100% - 390px))!important;object-position:46.3% 50%!important}
+html[data-portrait] section>img[data-src*="corma/a-view-4"]{height:min(1168px,calc(100% - 390px))!important;object-position:50.0% 50%!important}
+html[data-portrait] section>img[data-src*="corma/a-view-5"]{height:min(1012px,calc(100% - 390px))!important;object-position:52.5% 50%!important}
+html[data-portrait] section>img[data-src*="corma/a-view-6"]{height:min(1321px,calc(100% - 390px))!important;object-position:44.4% 50%!important}
+html[data-portrait] section>img[data-src*="corma/a-view-7"]{height:min(1215px,calc(100% - 390px))!important;object-position:50.0% 50%!important}
+html[data-portrait] section>img[data-src*="corma/b-view-1"]{height:min(759px,calc(100% - 390px))!important;object-position:60.0% 50%!important}
+html[data-portrait] section>img[data-src*="corma/b-view-2"]{height:min(1085px,calc(100% - 390px))!important;object-position:40.9% 50%!important}
+html[data-portrait] section>img[data-src*="corma/b-view-3"]{height:min(1168px,calc(100% - 390px))!important;object-position:52.1% 50%!important}
+html[data-portrait] section>img[data-src*="corma/b-view-4"]{height:min(1168px,calc(100% - 390px))!important;object-position:43.7% 50%!important}
+html[data-portrait] section>img[data-src*="corma/b-view-5"]{height:min(1168px,calc(100% - 390px))!important;object-position:55.2% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-1"]{height:min(779px,calc(100% - 390px))!important;object-position:59.1% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-2"]{height:min(1266px,calc(100% - 390px))!important;object-position:55.8% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-3"]{height:min(1321px,calc(100% - 390px))!important;object-position:46.3% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-4"]{height:min(920px,calc(100% - 390px))!important;object-position:61.8% 50%!important}
+html[data-portrait] section>img[data-src*="corma/c-view-5"]{height:min(1266px,calc(100% - 390px))!important;object-position:50.0% 50%!important}
+html[data-portrait] section>img[data-src*="experience/vr-experience"]{height:min(1266px,calc(100% - 390px))!important;object-position:53.8% 50%!important}
+html[data-portrait] section>img[data-src*="experience/ring-experience"]{height:min(1215px,calc(100% - 390px))!important;object-position:32.0% 50%!important}
+html[data-portrait] [data-label="Title"]>div:first-of-type{left:0!important;top:0!important;padding:72px!important}
+html[data-portrait] [data-label="Title"]>div:first-of-type>div:first-child{left:72px!important;bottom:auto!important;top:72px!important}
+html[data-portrait] [data-label="Title"] img[src*="corma-logo"]{width:900px!important;max-width:100%!important}
+html[data-portrait] [data-label="Title"]>div:first-of-type>div:last-child>div[style*="font-size"]{font-size:32px!important;letter-spacing:.14em!important;line-height:1.5!important}
+html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1){left:72px!important;top:210px!important;width:936px!important}
+html[data-portrait] [data-label="Hall Map"] h2{font-size:104px!important}
+html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1)>div:nth-of-type(2){font-size:36px!important}
+html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1)>div:last-child{margin-top:44px!important;gap:110px!important}
+html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(1)>div:last-child>div>div:last-child{font-size:28px!important}
+html[data-portrait] [data-label="Hall Map"]>div:nth-of-type(2){--k:min(1,calc((var(--Hn) - 960)/943));left:50%!important;top:760px!important;width:871px!important;height:822px!important;transform-origin:50% 0;animation:none!important;transform:translateX(-50%) scale(var(--mk,1.15))}
+html[data-portrait] [data-label="Index"]>div:first-of-type{left:72px!important;top:240px!important;width:936px!important;height:auto!important}
+html[data-portrait] [data-label="Index"]>div:first-of-type>div:nth-of-type(2){font-size:36px!important;margin-bottom:44px!important}
+html[data-portrait] [data-label="Index"] button{grid-template-columns:96px 1fr auto!important;gap:16px!important;padding:var(--ip,40px) 0!important}
+html[data-portrait] [data-label="Index"] button[style*="display:none"],html[data-portrait] [data-label="Index"] button[style*="display: none"]{display:none!important}
+html[data-portrait] [data-label="Index"] button span{font-size:42px!important;letter-spacing:.06em!important}
+html[data-portrait] [data-label="Design Proposal A"]>div:first-of-type,html[data-portrait] [data-label="Design Proposal B"]>div:first-of-type,html[data-portrait] [data-label="Design Proposal C"]>div:first-of-type,html[data-portrait] [data-label="Interactive Experience A"]>div:first-of-type,html[data-portrait] [data-label="Interactive Experience B"]>div:first-of-type,html[data-portrait] [data-label="Giveaways"]>div:first-of-type{left:72px!important;right:72px!important}
+html[data-portrait] [data-label="Design Proposal A"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Design Proposal B"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Design Proposal C"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Interactive Experience A"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Interactive Experience B"]>div:first-of-type>div:first-child,html[data-portrait] [data-label="Giveaways"]>div:first-of-type>div:first-child{font-size:36px!important}
+html[data-portrait] [data-label="Design Proposal A"] h2,html[data-portrait] [data-label="Design Proposal B"] h2,html[data-portrait] [data-label="Design Proposal C"] h2,html[data-portrait] [data-label="Interactive Experience A"] h2,html[data-portrait] [data-label="Interactive Experience B"] h2,html[data-portrait] [data-label="Giveaways"] h2{font-size:118px!important}
+html[data-portrait] [data-label$="Layout"]>div:nth-of-type(1){left:72px!important;width:936px!important;top:220px!important;height:calc(var(--H) - 440px)!important}
+html[data-portrait] [data-label$="Layout"] h2{font-size:100px!important}
+html[data-portrait] [data-label$="Layout"]>div:nth-of-type(1)>div:last-child{margin-top:auto!important;gap:34px!important;font-size:42px!important}
+html[data-portrait] [data-label$="Layout"]>div:nth-of-type(1) [data-hot-dot]{width:76px!important;height:76px!important;font-size:38px!important}
+html[data-portrait] [data-label$="Layout"]>div:nth-of-type(2){left:30px!important;width:1020px!important;height:auto!important;aspect-ratio:4/1;top:calc(50% - 130px)!important}
+html[data-portrait] [data-label$="Layout"]>div:nth-of-type(2) [data-hot-dot]{width:64px!important;height:64px!important;font-size:32px!important}
+html[data-portrait] video[data-film]{object-fit:contain!important}
+html[data-portrait] [data-label^="Giveaways ·"] .gv{cursor:default!important}
+html[data-portrait] [data-label="Giveaways · Bath Bombs"]>div:first-of-type,html[data-portrait] [data-label="Giveaways · Insulated Thermal Bottle"]>div:first-of-type,html[data-portrait] [data-label="Giveaways · Key Chain"]>div:first-of-type,html[data-portrait] [data-label="Giveaways · Oura Ring"]>div:first-of-type{left:72px!important;top:220px!important;width:936px!important;height:auto!important}
+html[data-portrait] [data-label="Giveaways · Bath Bombs"]>.gv,html[data-portrait] [data-label="Giveaways · Insulated Thermal Bottle"]>.gv,html[data-portrait] [data-label="Giveaways · Key Chain"]>.gv,html[data-portrait] [data-label="Giveaways · Oura Ring"]>.gv{left:0!important;right:0!important;top:calc(50% + 20px)!important;width:1080px!important;height:720px!important;margin-top:-250px}
+html[data-portrait] [data-label="Giveaways · Earphones"]>div:first-of-type,html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"]>div:first-of-type{left:72px!important;right:72px!important;top:200px!important}
+html[data-portrait] [data-label="Giveaways · Earphones"]>div:nth-of-type(2),html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"]>div:nth-of-type(2){left:0!important;right:0!important;top:auto!important;bottom:200px!important;height:calc(var(--H) - 700px)!important;flex-direction:column!important;align-items:center!important;justify-content:space-evenly!important}
+html[data-portrait] [data-label="Giveaways · Earphones"] .gv,html[data-portrait] [data-label="Giveaways · Ring Holder for Cell"] .gv{height:min(624px,calc((var(--H) - 730px)/2))!important;width:auto!important;aspect-ratio:3/2}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type{left:72px!important;right:72px!important;top:190px!important;grid-template-columns:repeat(2,456px)!important;row-gap:min(44px,calc((var(--H) - 1500px)/8))!important}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:first-child{height:auto!important;grid-column:1/-1!important;margin-bottom:min(30px,calc((var(--H) - 1600px)/8))}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:nth-child(2){grid-column:1/-1!important}
+html[data-portrait] [data-label="Giveaways · Desk"] .gv{width:456px!important;height:calc(min(304px,(var(--H) - 1010px)/3))!important}
+html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:nth-child(2) .gv{width:936px!important;height:calc(min(560px,(var(--H) - 1010px)/3*1.35))!important}
+html[data-portrait] [data-label="Giveaways · Desk"] .gv+div>div:first-child{font-size:29px!important;letter-spacing:.03em!important}
+html[data-portrait] [data-label="Giveaways · Desk"] .gv+div>div:last-child{font-size:27px!important}
+html[data-portrait] [data-label^="Giveaways ·"]>div:first-of-type>div[style*="font-size:28px"],html[data-portrait] [data-label="Giveaways · Desk"]>div:first-of-type>div:first-child>div:last-child{font-size:36px!important}
+html[data-portrait] [data-label^="Giveaways ·"] .gv .gv-in{transform:none!important;box-shadow:none!important}
+html[data-portrait] [data-label^="Giveaways ·"] h2{font-size:92px!important}
+html[data-portrait] [data-label="Thank you"]>div:first-of-type{padding:72px!important}
+html[data-portrait] [data-label="Thank you"] h2{font-size:150px!important}
+html[data-portrait] [data-label="Thank you"] a{font-size:42px!important}
+html[data-portrait] [data-label="Thank you"]>div[style*="bottom:128px"],html[data-portrait] [data-label="Thank you"]>div[style*="bottom: 128px"]{left:72px!important;right:72px!important;bottom:230px!important;font-size:25px!important;line-height:1.45!important;white-space:normal!important;color:rgba(255,255,255,.5)!important}

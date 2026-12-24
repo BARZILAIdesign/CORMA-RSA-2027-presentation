@@ -28,7 +28,7 @@
     if(p){
       var H=Math.max(1240,Math.min(2500,Math.round(1080*h/w)));
       root.setAttribute('data-portrait','');
-      root.style.setProperty('--H',H+'px');
+      root.style.setProperty('--H',H+'px');root.style.setProperty('--mk',Math.max(.6,Math.min(1.15,(H-960)/822)).toFixed(3));root.style.setProperty('--ip',Math.max(20,Math.min(72,(H-1000)/14)).toFixed(0)+'px');
       if(d.getAttribute('height')!==String(H)||d.getAttribute('width')!=='1080'){d.setAttribute('width','1080');d.setAttribute('height',String(H));}
     }else{
       root.removeAttribute('data-portrait');
